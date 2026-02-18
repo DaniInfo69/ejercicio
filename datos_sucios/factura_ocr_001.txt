@@ -1,0 +1,13 @@
+
+        ### RECEPTOR: PROVEEDORA INDUSTRIAL TUXPAN ###
+        RFC: PITX990101-AAA | Folio: _88291_
+        Fecha: 2026/02/12  T:10:00:15
+        *--------------------------------------------*
+        CONCEPTO: Pago por servicios de mantenimiento
+        de servidores y respaldo en la nube.
+        SUBTOTAL: $ 1,724.14
+        IVA (16%): $ 275.86
+        TOTAL: 2000.00 MXN
+        *--------------------------------------------*
+        Gracias por su preferencia. Emitido en Jalisco.
+        
